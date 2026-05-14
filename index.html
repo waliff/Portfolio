@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kossi N'Waliff SONHAYE — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Curseur personnalisé -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Bruit de fond -->
+  <div class="noise"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">KNS<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Accueil</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#experience">Expérience</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mobile-link">Accueil</a></li>
+      <li><a href="#about" class="mobile-link">À propos</a></li>
+      <li><a href="#skills" class="mobile-link">Compétences</a></li>
+      <li><a href="#experience" class="mobile-link">Expérience</a></li>
+      <li><a href="#projects" class="mobile-link">Projets</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">DEV</div>
+    <div class="hero-content">
+      <div class="hero-tag reveal">Étudiant en Informatique · Lomé, Togo</div>
+      <h1 class="hero-name reveal">
+        <span class="line">Kossi</span>
+        <span class="line accent">N'Waliff</span>
+        <span class="line">SONHAYE</span>
+      </h1>
+      <p class="hero-sub reveal">Développeur Web &amp; Mobile passionné — je transforme des idées en expériences
+        numériques concrètes.</p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn-ghost">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroller</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-socials">
+      <a href="mailto:credosonhaye@gmail.com" title="Email">✉</a>
+      <a href="tel:+22870434330" title="Téléphone">☎</a>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 — À propos</div>
+      <div class="about-grid">
+        <div class="about-photo-wrap reveal">
+          <div class="about-photo-frame">
+            <img src="assets/profile.png" alt="Photo de Kossi N'Waliff SONHAYE" class="about-photo-img"
+              onerror="this.style.display='none'" />
+          </div>
+          <div class="about-stat-card">
+            <div class="stat-number">3+</div>
+            <div class="stat-label">Années de<br>formation</div>
+          </div>
+          <div class="about-stat-card card-2">
+            <div class="stat-number">10+</div>
+            <div class="stat-label">Technologies<br>maîtrisées</div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <h2 class="section-title">Passionné par le<br><em>code qui crée</em></h2>
+          <p>Je suis <strong>Kossi N'Waliff SONHAYE</strong>, étudiant en Licence de Génie Logiciel à l'UCAO-UUT de
+            Lomé. Je combine rigueur technique et curiosité permanente pour concevoir des solutions numériques efficaces
+            et innovantes.</p>
+          <p>Curieux, autonome et toujours en quête d'apprentissage, je cherche à mettre mes compétences au service de
+            projets concrets — que ce soit en développement web, mobile ou en conception logicielle.</p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <div class="info-label">Localisation</div>
+                <div class="info-value">Lomé, Togo</div>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">🎓</span>
+              <div>
+                <div class="info-label">Formation</div>
+                <div class="info-value">Génie Logiciel — L3</div>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📧</span>
+              <div>
+                <div class="info-label">Email</div>
+                <div class="info-value">credosonhaye@gmail.com</div>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📱</span>
+              <div>
+                <div class="info-label">Téléphone</div>
+                <div class="info-value">+228 70 43 43 30</div>
+              </div>
+            </div>
+          </div>
+          <div class="about-langs">
+            <div class="lang-item"><span class="lang-name">Français</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width:100%"></div>
+              </div><span class="lang-level">Courant</span>
+            </div>
+            <div class="lang-item"><span class="lang-name">Anglais</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width:55%"></div>
+              </div><span class="lang-level">Intermédiaire</span>
+            </div>
+            <div class="lang-item"><span class="lang-name">Ewé</span>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width:40%"></div>
+              </div><span class="lang-level">Parlé</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">02 — Compétences</div>
+      <h2 class="section-title reveal">Mon arsenal<br><em>technique</em></h2>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">⌨️</div>
+          <h3>Langages</h3>
+          <div class="skill-tags">
+            <span class="tag">Java</span>
+            <span class="tag">Dart</span>
+            <span class="tag">C</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Python</span>
+            <span class="tag">PHP</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">🌐</div>
+          <h3>Développement Web</h3>
+          <div class="skill-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag">Laravel</span>
+            <span class="tag">Spring Boot</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">📱</div>
+          <h3>Mobile</h3>
+          <div class="skill-tags">
+            <span class="tag highlight">Flutter</span>
+            <span class="tag">Dart</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">🗄️</div>
+          <h3>Bases de données</h3>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Oracle</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">🛠️</div>
+          <h3>Outils</h3>
+          <div class="skill-tags">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">NetBeans</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">🤝</div>
+          <h3>Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="tag">Travail en équipe</span>
+            <span class="tag">Autonomie</span>
+            <span class="tag">Adaptation</span>
+            <span class="tag">Résolution de pb</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPÉRIENCE & FORMATION -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-label">03 — Parcours</div>
+      <h2 class="section-title reveal">Expérience &amp;<br><em>Formation</em></h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Juil. – Sept. 2025</div>
+          <div class="timeline-card">
+            <div class="timeline-type">Stage</div>
+            <h3>AGRIDIGITALE — La Référence Africaine</h3>
+            <p>Réalisation d'une plateforme web de promotion de produits et d'expertises locales. Conception,
+              développement et déploiement d'une solution numérique complète au service de l'agriculture africaine.</p>
+            <div class="timeline-tags">
+              <span>Web</span><span>Laravel</span><span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2023 – 2026</div>
+          <div class="timeline-card">
+            <div class="timeline-type">Formation</div>
+            <h3>Licence en Génie Logiciel</h3>
+            <p>UCAO-UUT, Lomé — Licence 3ème année. Formation approfondie en conception logicielle, développement web et
+              mobile, bases de données et génie logiciel.</p>
+            <div class="timeline-tags">
+              <span>Génie Logiciel</span><span>UCAO-UUT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2020 – 2023</div>
+          <div class="timeline-card">
+            <div class="timeline-type">Baccalauréat</div>
+            <h3>Baccalauréat Série D — Mention Assez Bien</h3>
+            <p>Lycée Scientifique Robert Mattle, Sotouboua. Spécialité sciences, avec solides bases en mathématiques et
+              sciences naturelles.</p>
+            <div class="timeline-tags">
+              <span>Sciences</span><span>Mention AB</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">04 — Projets</div>
+      <h2 class="section-title reveal">Mes réalisations</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-num">01</div>
+          <div class="project-visual">🌾</div>
+          <h3>Plateforme AGRIDIGITALE</h3>
+          <p>Plateforme web de promotion de produits et d'expertises locales africaines. Interface utilisateur
+            intuitive, gestion de contenu dynamique.</p>
+          <div class="project-stack">
+            <span>Laravel</span><span>MySQL</span><span>HTML/CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-type">Stage · 2025</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-num">02</div>
+          <div class="project-visual">📱</div>
+          <h3>App Mobile Flutter</h3>
+          <p>Application mobile développée avec Flutter et Dart, avec intégration Firebase pour la gestion des données
+            en temps réel.</p>
+          <div class="project-stack">
+            <span>Flutter</span><span>Dart</span><span>Firebase</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-type">Projet académique</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-num">03</div>
+          <div class="project-visual">🖥️</div>
+          <h3>Projet Spring Boot</h3>
+          <p>Application backend Java avec Spring Boot, gestion d'API REST et intégration base de données relationnelle
+            Oracle/MySQL.</p>
+          <div class="project-stack">
+            <span>Java</span><span>Spring Boot</span><span>Oracle</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-type">Projet académique</span>
+          </div>
+        </div>
+
+      </div>
+      <p class="projects-note reveal">💡 D'autres projets arrivent bientôt — restez connecté !</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">05 — Contact</div>
+      <h2 class="section-title reveal">Travaillons<br><em>ensemble</em></h2>
+      <p class="contact-sub reveal">Ouvert aux opportunités de stage, projets collaboratifs et nouvelles aventures tech.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <a href="mailto:credosonhaye@gmail.com" class="contact-card">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <div class="contact-card-label">Email</div>
+              <div class="contact-card-value">credosonhaye@gmail.com</div>
+            </div>
+          </a>
+          <a href="tel:+22870434330" class="contact-card">
+            <div class="contact-icon">📱</div>
+            <div>
+              <div class="contact-card-label">Téléphone</div>
+              <div class="contact-card-value">+228 70 43 43 30</div>
+            </div>
+          </a>
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-card-label">Localisation</div>
+              <div class="contact-card-value">Lomé, Togo</div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" placeholder="Votre nom" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="votre@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Envoyer le message</button>
+          <div class="form-success" id="formSuccess">✅ Message envoyé ! Je vous répondrai bientôt.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">KNS<span class="dot">.</span></div>
+        <div class="footer-interests">
+          <span>🏀 Basketball</span>
+          <span>🎵 Musique</span>
+          <span>✈️ Voyage</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Kossi N'Waliff SONHAYE — Tous droits réservés</p>
+        <p>Conçu &amp; développé avec ❤️ à Lomé</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
