@@ -53,6 +53,44 @@ img {
   display: block;
 }
 
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 1.3rem;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+.hero-socials a .material-symbols-outlined,
+.info-icon.material-symbols-outlined,
+.skill-cat-icon.material-symbols-outlined,
+.project-visual .material-symbols-outlined,
+.contact-icon.material-symbols-outlined,
+.footer-icon,
+.form-success-icon,
+.footer-heart {
+  font-size: 1.5rem;
+}
+
+.footer-icon {
+  margin-right: 0.5rem;
+}
+
+.form-success-icon {
+  vertical-align: middle;
+  margin-right: 0.4rem;
+}
+
+.footer-heart {
+  color: var(--gold);
+}
+
 /* ===========================
    CURSOR
 =========================== */
@@ -931,7 +969,15 @@ body:hover .cursor-follower {
   font-size: 1.1rem;
   max-width: 500px;
   margin-top: -2rem;
-  margin-bottom: 4rem;
+  margin-bottom: 2rem;
+}
+
+.download-cv {
+  margin-bottom: 2rem;
+}
+
+.download-cv .btn-primary {
+  padding: 1rem 2rem;
 }
 
 .contact-grid {
